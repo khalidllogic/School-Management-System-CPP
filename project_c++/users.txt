@@ -1,0 +1,3 @@
+admin admin Admin 771234567 1
+khaled ateyh Admin 770133736 1
+mohemmed 1234 Employee 770123456 1

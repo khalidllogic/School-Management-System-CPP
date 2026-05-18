@@ -1,0 +1,5 @@
+101 ahmed G10 85.5
+102 salem G11 90
+103 fatima G10 78.25
+104 khaled G12 88
+105 mariam G11 92.5
